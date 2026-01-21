@@ -1,0 +1,13 @@
+# Uploaded files
+users/*
+!users/.gitkeep
+
+# Environment
+.env
+
+# Mac files
+.DS_Store
+__MACOSX
+
+# Docker volumes
+mysql_data/
