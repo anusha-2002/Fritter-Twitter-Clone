@@ -1,0 +1,275 @@
+body {
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  background-color: #f7f9fa;
+}
+.twt-main {
+  height: 100%;
+  width: 100%;
+}
+.twt-login {
+  display: inline-grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 150px 1fr;
+  width: 50%;
+  height: 100vh;
+  position: relative;
+  background-color: white;
+  float: right;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.08);
+}
+
+.twitterIcon-bird {
+  position: absolute;
+  width: 1200px;
+  top: -145px;
+  left: 15px;
+  overflow: hidden;
+}
+.login-box {
+  margin-left: 60px;
+  margin-top: 31px;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 1fr 1fr auto;
+  font-size: 14px;
+  line-height: 20px;
+  width: 210px;
+  height: 46px;
+  grid-column-gap: 10px;
+}
+.input-box {
+  border: 1px solid #e1e8ed;
+  border-radius: 4px;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  width: 210px;
+  font-size: 14px;
+  background-color: #f7f9fa;
+  transition: all 0.2s ease;
+}
+.input-box:focus {
+  outline: none;
+  border-color: #1da1f2;
+  background-color: white;
+  box-shadow: 0 0 0 3px rgba(29, 161, 242, 0.1);
+}
+::placeholder {
+  font-size: 14px;
+  line-height: 20px;
+  color: #657786;
+}
+.login-btn {
+  background-color: #fff;
+  border: 1px solid #1da1f2;
+  color: #1da1f2;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 14px;
+  width: 70px;
+  cursor: pointer;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  transition: all 0.2s ease;
+}
+.login-btn:hover {
+  background-color: rgba(29, 161, 242, 0.1);
+}
+
+.login-link {
+  grid-area: 2/2/3/3;
+  color: #aab8c2;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.slow-login {
+  justify-self: center;
+  width: 355px;
+  color: #14171a;
+  font-weight: 500;
+  padding: 20px 0;
+}
+.login-bird {
+  width: 60px;
+  display: block;
+  margin-bottom: 20px;
+}
+.login-small-display {
+  display: none;
+}
+.front-para {
+  font-size: 27px;
+  line-height: 32px;
+  display: block;
+  margin-bottom: 24px;
+  font-weight: 800;
+  color: #0f1419;
+}
+.join {
+  font-size: 17px;
+  line-height: 24px;
+  display: block;
+  margin-bottom: 24px;
+  color: #536471;
+}
+.signup-btn {
+  margin-top: 12px;
+  background-color: #1da1f2;
+  border: 1px solid #1da1f2;
+  color: #fff;
+  transition: all 0.2s ease;
+}
+.signup-btn:hover {
+  background-color: #1a91da;
+  box-shadow: 0 4px 12px rgba(29, 161, 242, 0.3);
+}
+.signin-btn {
+  background-color: #fff;
+  border: 1px solid #d3d3d3;
+  color: #1da1f2;
+  transition: all 0.2s ease;
+}
+.signin-btn:hover {
+  background-color: #f7f9fa;
+  border-color: #1da1f2;
+}
+
+.pri-btn {
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 20px;
+  padding: 10px 24px;
+  margin-bottom: 16px;
+  width: 350px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+.twt-features {
+  background: url("https://logos-download.com/wp-content/uploads/2016/02/Twitter_logo_bird_transparent_png.png");
+  background-repeat: no-repeat;
+  background-size: 1200px;
+  background-position: 0px -140px;
+  width: 50%;
+  height: 100vh;
+  background-color: #1da1f2;
+  float: left;
+}
+.features-div {
+  margin: auto;
+  width: 370px;
+  margin-top: 230px;
+}
+.twt-icon {
+  position: relative;
+  float: left;
+  width: 35px;
+  margin-right: 20px;
+}
+.twt-features p {
+  position: relative;
+  top: 5px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #fff;
+  padding-bottom: 30px;
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  border-top: 1px solid #e6ecf0;
+  background-color: #fff;
+}
+ul {
+  background: #fff;
+  display: flex;
+  color: #aab8c2;
+}
+li {
+  display: inline-block;
+  padding-left: 18px;
+  font-size: 12px;
+}
+
+footer a {
+  color: #657786;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+footer a:hover {
+  color: #1da1f2;
+}
+
+.error-li {
+  margin: 25px 0px;
+}
+
+.span-fp-error {
+  overflow: hidden;
+  padding: 12px;
+  background-color: #ffebee;
+  border: 1px solid #ef5350;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #c62828;
+}
+
+@media (max-width: 800px) {
+  .twt-main {
+    display: grid;
+    min-height: 600px;
+  }
+  .twt-features {
+    width: auto;
+    height: 40vh;
+    background-size: 180%;
+  }
+  .features-div {
+    margin-top: 50px;
+  }
+  .twt-login {
+    width: auto;
+    height: 60vh;
+  }
+  /* .twt-login form{
+		display: none;
+	} */
+  footer ul {
+    display: none;
+    text-align: center;
+  }
+  .login-bird {
+    display: inline-block;
+  }
+
+  .login-box {
+    margin-left: 0;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+  }
+  .login-btn {
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 20px;
+    padding: 6px 16px;
+    margin-bottom: 16px;
+    margin-top: 10px;
+    width: 200px;
+  }
+}
+
+.con {
+  width: 200%;
+  text-align: center;
+}
+button:focus {
+  outline: none !important;
+}
